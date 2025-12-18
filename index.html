@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Arya Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: linear-gradient(135deg, #0d0d2b, #1e2167);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: rgba(10, 10, 47, 0.95);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+    nav .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #9c97f1;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+    nav ul li {
+      margin: 0 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #9c97f1;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      min-height: 100vh;
+      padding-top: 100px;
+    }
+    .hero-text {
+      width: 50%;
+    }
+    .hero-text h1 {
+      font-size: 3rem;
+    }
+    .hero-text .purple {
+      color: #9c97f1;
+    }
+    #element {
+      color: #9c97f1;
+      font-weight: 600;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    .btn {
+      padding: 12px 24px;
+      margin-right: 15px;
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+    }
+    .hero img {
+      width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(156,151,241,0.5);
+    }
+
+    /* Section Styling */
+    section {
+      padding: 80px 60px;
+      text-align: center;
+    }
+    section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    .textgrey {
+      color: #ccc;
+      font-size: 1.2rem;
+    }
+
+    /* Work Experience */
+    .work-box {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+    .work-card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px;
+      width: 250px;
+      transition: transform 0.3s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-10px);
+    }
+    .work-card img {
+      width: 50px;
+      margin-bottom: 15px;
+    }
+    .work-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #9c97f1;
+    }
+    .work-card p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0e0e1a;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer h3 {
+      margin-bottom: 20px;
+      color: #9c97f1;
+    }
+    footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    footer ul li {
+      margin: 0 15px;
+      color: white;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+    footer ul li:hover {
+      color: #9c97f1;
+    }
+    .footer-right {
+      color: grey;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text, .hero img {
+        width: 100%;
+      }
+      nav {
+        flex-direction: column;
+      }
+      nav ul {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Aryan Portfolio</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Hey, My name is <span class="purple">Aryan</span></h1>
+        <h2>I am a passionate <span id="element"></span></h2>
+        <div class="buttons">
+          <a href="https://github.com/aryanarya3674" target="_blank"><button class="btn">Visit GitHub</button></a>
+          <a href="resume.pdf" download><button class="btn">Download CV</button></a>
+        </div>
+      </div>
+      <div>
+        <img src="bg.png" alt="Aryan Portfolio Image">
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience">
+      <span class="textgrey">What I have done so far</span>
+      <h1>Work Experience</h1>
+      <div class="work-box">
+        <div class="work-card">
+          <img src="developer.webp" alt="Frontend Developer">
+          <h3>Frontend Developer</h3>
+          <p>Built responsive websites using HTML, CSS, JavaScript, and React. Focused on clean UI/UX design.</p>
+        </div>
+        <div class="work-card">
+          <img src="developer.webp" alt="Backend Developer">
+          <h3>Backend Developer</h3>
+          <p>Developed REST APIs with Node.js and Express. Worked with databases like MongoDB and MySQL.</p>
+        </div>
+        <div class="work-card">
+          <img src="developer.webp" alt="Fullstack Developer">
+          <h3>Fullstack Developer</h3>
+          <p>Development means building both the frontend (user interface) and backend (server, database, logic) of a web application.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <h3>Aryan Developer Portfolio</h3>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Services</li>
+      <li>Portfolio</li>
+      <li>Contact</li>
+    </ul>
+    <div class="footer-right">
+      © 2025 Aryan Arya. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer','Web Designer','Software Engineer'],
+      typeSpeed: 50,
+      backSpeed: 30,
+      loop: true
+    });
+  </script>
+</body>
+</html>
